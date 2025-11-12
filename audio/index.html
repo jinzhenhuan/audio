@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Word到Excel章节提取工具 - 快速高效地从Word文档中提取章节并导出为Excel文件">
+    <meta name="keywords" content="Word, Excel, 章节提取, 文档转换, 工具">
+    <title>Word到Excel章节提取工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
+                <span class="brand-icon">📄</span>
+                <span class="brand-name">文档助手</span>
+            </div>
+            <div class="navbar-links">
+                <a href="#" class="nav-link active">首页</a>
+                <a href="#" class="nav-link">功能介绍</a>
+                <a href="#" class="nav-link">使用教程</a>
+                <a href="#" class="nav-link">关于我们</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <h1>Word到Excel章节提取工具</h1>
+        
+        <div class="main-content">
+            <div class="upload-section">
+                <!-- 拖拽上传区域 -->
+                <div class="upload-container">
+                    <div id="dropArea" class="drop-area">
+                        <div class="icon"><i class="fas fa-file-word"></i></div>
+                        <h2>拖拽Word文档到此处</h2>
+                        <p>或者</p>
+                        <label class="upload-button">
+                            选择文件
+                            <input type="file" id="fileInput" accept=".docx">
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- 进度条 -->
+                <div class="progress-container">
+                    <div id="progressBar" class="progress-bar">
+                        <div id="progressFill" class="progress-fill"></div>
+                    </div>
+                    <p id="progressText">准备就绪</p>
+                </div>
+            </div>
+            
+            <div class="result-section">
+                <!-- 处理结果 -->
+                <div class="result-container">
+                    <h3>提取的章节</h3>
+                    <div id="chapterList" class="chapter-list">
+                        <!-- 章节列表将在这里动态生成 -->
+                    </div>
+                    
+                    <button id="downloadButton" class="download-button" disabled>下载Excel文件</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about footer-section">
+                <h3>关于文档助手</h3>
+                <p>我们致力于提供高效、便捷的文档处理工具，帮助您简化工作流程，提高办公效率。</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-weixin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-weibo"></i></a>
+                    <a href="#" class="social-link"><i class="far fa-envelope"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copyright">©️2025 香港胤燚有限公司</p>
+        </div>
+    </footer>
+    
+    <!-- 加载必要的库 -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/docx@8.2.1/build/index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 主脚本 -->
+    <script src="script.js"></script>
+</body>
+</html>
